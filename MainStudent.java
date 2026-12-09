@@ -1,7 +1,7 @@
 public class MainStudent{
 public static void main(String[]args){
 
-Student2 student=new Studrnt2();
+Student2 student=new Student2();
 
 student.setName("Anne");
 student.setAge(-3);
