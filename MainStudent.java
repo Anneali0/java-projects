@@ -1,4 +1,4 @@
-public class MainStudent2{
+public class MainStudent{
 public static void main(String[]args){
 
 Student2 student=new Studrnt2();
